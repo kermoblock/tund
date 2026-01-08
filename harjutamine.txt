@@ -8,4 +8,4 @@ IT-ettevõtted ja idufirmad
 
 üliõpilased ja õpetajad
 
-avatud lähtekoodiga projektide kogukonnad
+GitHubi saan kasutada veebis aadressil github.com ,et salvestada oma projekte. Seda kasutan koolitööde, isiklike projektide ja programmerimise ajal.
