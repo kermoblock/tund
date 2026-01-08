@@ -8,4 +8,7 @@ IT-ettevõtted ja idufirmad
 
 üliõpilased ja õpetajad
 
-avatud lähtekoodiga projektide kogukonnad
+GitHubi saan kasutada veebis aadressil github.com ,et salvestada oma projekte. Seda kasutan koolitööde, isiklike projektide ja programmerimise ajal.
+
+GitHub Inc. asutati 2008. aastal Tom Preston-Werneri, Chris Wanstrathi ja PJ Hyetti poolt. GitHubi teenus tehti avalikult kättesaadavaks samuti 2008. aastal, pakkudes arendajatele platvormi koodi jagamiseks ja koostööks Git-versioonihalduse abil.
+
